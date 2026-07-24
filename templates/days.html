@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Plan - TravelMate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='days.css') }}">
+</head>
+<body>
+
+<div class="plan-box">
+    <h1>✈️ Plan Your Trip</h1>
+
+    <form action="{{ url_for('booking') }}" method="get">
+
+        <label>Number of Days</label>
+        <select required>
+            <option value="">Select</option>
+            <option>1 Day</option>
+            <option>2 Days</option>
+            <option>3 Days</option>
+            <option>5 Days</option>
+            <option>7 Days</option>
+        </select>
+
+        <label>Travel Mode</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Car</option>
+            <option>Bus</option>
+            <option>Train</option>
+            <option>Flight</option>
+        </select>
+
+        <label>Hotel Type</label>
+        <select required>
+            <option value="">Select</option>
+            <option>Budget</option>
+            <option>Standard</option>
+            <option>Luxury</option>
+        </select>
+
+        <button type="submit">Confirm Booking</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>

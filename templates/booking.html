@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TravelMate - Booking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Book Your Trip</h1>
+
+        <a href="/booking">
+            <button>Continue to Booking</button>python
+        </a>
+
+            <label>Full Name</label><br>
+            <input type="text" name="name" placeholder="Enter your name" required><br><br>
+
+            <label>Email</label><br>
+            <input type="email" name="email" placeholder="Enter your email" required><br><br>
+
+            <label>Phone Number</label><br>
+            <input type="tel" name="phone" placeholder="Enter your phone number" required><br><br>
+
+            <label>Destination</label><br>
+            <select name="destination" required>
+                <option value="">-- Select Destination --</option>
+                <option>Ooty</option>
+                <option>Kodaikanal</option>
+                <option>Valparai</option>
+                <option>Yercaud</option>
+                <option>Madurai</option>
+                <option>Rameswaram</option>
+                <option>Kanyakumari</option>
+                <option>Mahabalipuram</option>
+                <option>Thanjavur</option>
+                <option>Hogenakkal Falls</option>
+                <option>Courtallam</option>
+                <option>Chennai Marina Beach</option>
+            </select><br><br>
+
+            <label>Number of Travelers</label><br>
+            <input type="number" name="travelers" min="1" required><br><br>
+
+            <label>Travel Date</label><br>
+            <input type="date" name="date" required><br><br>
+
+            <label>Number of Days</label><br>
+            <input type="number" name="days" min="1" required><br><br>
+
+            <label>Special Requests</label><br>
+            <textarea name="requests" rows="4" placeholder="Optional"></textarea><br><br>
+
+            <button type="submit">Confirm Booking</button>
+
+        </form>
+    </div>
+
+</body>
+</html>

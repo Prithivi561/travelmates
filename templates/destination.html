@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Destination - TravelMate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='destination.css') }}">
+</head>
+<body>
+
+    <h1 class="title">🌍 Choose Your Destination</h1>
+
+    <div class="container">
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/ooty.jpg') }}" alt="Ooty">
+            <h3>Ooty</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/kodaikanal.jpg') }}" alt="Kodaikanal">
+            <h3>Kodaikanal</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/kanyakumari.jpg') }}" alt="Kanyakumari">
+            <h3>Kanyakumari</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/madurai.jpg') }}" alt="Madurai">
+            <h3>Madurai</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/rameswaram.jpg') }}" alt="Rameswaram">
+            <h3>Rameswaram</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/valparai.jpg') }}" alt="Valparai">
+            <h3>Valparai</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/hogenakkal.jpg') }}" alt="Hogenakkal Falls">
+            <h3>Hogenakkal Falls</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/mahabalipuram.jpg') }}" alt="Mahabalipuram">
+            <h3>Mahabalipuram</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/chennai.jpg') }}" alt="Chennai">
+            <h3>Chennai</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/thanjavur.jpg') }}" alt="Thanjavur">
+            <h3>Thanjavur</h3>
+            <a href="details" class="select-button">Select</a>
+        </div>
+
+    </div>
+
+    <div class="next">
+        <a href="{{ url_for('details') }}">
+            <button>Next →</button>
+        </a>
+    </div>
+
+</body>
+</html>

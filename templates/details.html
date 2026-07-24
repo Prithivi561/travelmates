@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traveler Details - TravelMate</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='details.css') }}">
+</head>
+<body>
+
+<div class="form-box">
+    <h1>📝 Traveler Details</h1>
+
+    <form action="days" method="get">
+
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Phone Number</label>
+        <input type="tel" placeholder="Enter your phone number" required>
+
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Number of Travelers</label>
+        <input type="number" min="1" placeholder="Enter number of travelers" required>
+
+        <button type="submit">Next →</button>
+
+    </form>
+</div>
+
+</body>
+</html>
